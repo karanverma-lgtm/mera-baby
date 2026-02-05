@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+  --valentine-pink: #FFB6C1;
+  --valentine-rose: #FF69B4;
+  --valentine-red: #DC143C;
+  --valentine-lavender: #E6E6FA;
+  --valentine-deep-pink: #FF1493;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+  
+  .gradient-valentine {
+    background: linear-gradient(135deg, #FFB6C1 0%, #FF69B4 50%, #FF1493 100%);
+  }
+  
+  .gradient-romantic {
+    background: linear-gradient(to bottom, #1a0a1f 0%, #4a0e4e 50%, #8b1538 100%);
+  }
+}
